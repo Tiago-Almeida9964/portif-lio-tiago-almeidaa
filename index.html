@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Tiago Elias</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Imagem fundo com códigos -->
+    <div class="bg-imagem"></div>
+
+    <!-- &lt; é o símbolo < escrito de forma segura no HTML -->
+    <div class="bg-codigo">
+        &lt;!DOCTYPE html&gt;<br>
+        &lt;html&gt;<br>
+        &nbsp;&nbsp;&lt;head&gt;<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&lt;title&gt;Portfólio&lt;/title&gt;<br>
+        &nbsp;&nbsp;&lt;/head&gt;<br>
+        &nbsp;&nbsp;&lt;body&gt;<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&lt;div&gt;...&lt;/div&gt;<br>
+        &nbsp;&nbsp;&lt;/body&gt;<br>
+        &lt;/html&gt;
+    </div>
+
+    <!-- Container geral centralizado -->
+    <div class="container-geral">
+        <div class="cartao-principal">
+            <!-- LADO ESQUERDO: foto + balõezinhos -->
+            <div class="coluna-esquerda">
+                <div class="foto-perfil"></div>
+
+                <p class="nome-perfil">Tiago Almeida</p>
+                <p class="subtitulo-perfil">Estudante de Segurança da Informação</p>
+
+                <div class="baloes-menu">
+                    <!-- data-alvo precisa ser igual ao id da seção -->
+                    <button class="botao-balao ativo" data-alvo="sobre">Sobre mim</button>
+                    <button class="botao-balao" data-alvo="formacao">Formação</button>
+                    <button class="botao-balao" data-alvo="redes">Redes sociais</button>
+                    <button class="botao-balao" data-alvo="portifolio">Portifólio</button>
+                    <button class="botao-balao" data-alvo="contato">Contato</button>
+                </div>
+            </div>
+
+            <!-- LADO DIREITO: conteúdo que troca -->
+            <div class="coluna-direita">
+
+                <!-- FORMAÇÃO -->
+                <section id="formacao" class="secao">
+                    <h2>Formação</h2>
+                    <br>
+                    <ul class="lista-formacao">
+                        <li> Tecnólogo em Segurança da Informação – FATEC
+                            Período: junho/2022 a agosto/2024.
+                        </li>
+                        <li> Tecnólogo em Segurança da Informação – Uninter
+                            Período: agosto/2024 a janeiro/2026.
+                        </li>
+                        <li> Curso de Gestão Administrativa com ERP TOTVS – Instituto da Oportunidade Social
+                            Ano de conclusão: 2017.
+                        </li>
+                        <li> Curso de Vendas – Centro Social Urbano
+                            Ano de conclusão: 2022.
+                        </li>
+                    </ul>
+                </section>
+
+
+                <!-- SOBRE MIM -->
+                <section id="sobre" class="secao ativa">
+                    <h2>Sobre mim</h2>
+                    <br>
+                    <p>Meu nome é Tiago, tenho 24 anos e sou estudante de Segurança da Informação. Já atuei com Suporte
+                        Técnico em TI, realizando manutenção de sistemas, atendimento ao usuário, resolução de
+                        problemas, instalação de softwares e configuração básica de redes. Tenho facilidade para
+                        aprender, boa comunicação e muita disposição para evoluir nesse ramo de Cyber Security.</p>
+                </section>
+
+                <!-- REDES SOCIAIS -->
+                <section id="redes" class="secao">
+                    <h2>Redes sociais</h2>
+                    <br>
+                    <p>Você pode me encontrar nas redes abaixo:</p>
+                    <ul class="lista-simples">
+                        <li>
+                            Facebook:
+                            <a href="https://www.facebook.com/share/1Kvsx98BUK/" target="_blank">
+                                Tiago Almeida
+                            </a>
+                        </li>
+                        <li>
+                            Instagram:
+                            <a href="https://www.instagram.com/t.almeida00/" target="_blank">
+                                @t.almeida00
+                            </a>
+                        </li>
+                        <li>
+                            X:
+                            <a href="https://x.com/tiago_hlr" target="_blank">
+                                Heeuler
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Portifólio -->
+                <section id="portifolio" class="secao">
+                    <h2>Portifólio</h2>
+                    <br>
+                    <p>
+                        Você pode analisar meu Portifólio acessando meu Linkedln abaixo:
+                    </p>
+                    <p>
+                        <a href="https://www.linkedin.com/in/tiago-elias-558b97257/" target="_blank">
+                            Linkedln - Tiago Elias
+                        </a>
+                    </p>
+                </section>
+
+                <!-- CONTATO -->
+                <section id="contato" class="secao">
+                    <h2>Contato</h2> <br>
+                    <p>Para falar comigo, use um dos contatos abaixo:</p>
+                    <ul class="lista-simples">
+                        <li> WhatsApp: <a href="https://wa.me/5547996206360" target="_blank"> Clique aqui para
+                                conversar no WhatsApp </a> </li>
+                        <li> E-mail: <a href="mailto:tiagoelias9964@gmail.com">
+                                tiagoelias9964@gmail.com
+                            </a> </li>
+                    </ul>
+                </section>
+
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2025 - Tiago Elias Couto de Almeida</p>
+        </footer>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

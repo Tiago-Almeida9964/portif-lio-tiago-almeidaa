@@ -1,0 +1,280 @@
+/* Reset básico: tira margens padrão do navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo: fundo escuro e altura mínima da tela toda */
+body {
+
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #1c1c20;
+    /* fundo escuro */
+    color: #f5f5f5;
+    min-height: 100vh;
+    font-size: 18px;
+}
+
+/* Imagem de fundo */
+.bg-imagem {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background-image: url("../img/fundo.jpg");
+
+    background-size: cover;
+    /* faz a imagem cobrir toda a tela */
+    background-position: center;
+    /* centraliza a imagem */
+    background-repeat: no-repeat;
+    /* não repete a imagem */
+
+    opacity: 0.10;
+    z-index: 0;
+    /* fica atrás de tudo */
+    pointer-events: none;
+    /* não atrapalha os cliques */
+}
+
+
+/* Texto de "códigos" no fundo, bem fraquinho */
+.bg-codigo {
+    position: fixed;
+    top: 10%;
+    left: 5%;
+    font-family: "Courier New", monospace;
+    /* fonte de código */
+    font-size: 24px;
+    line-height: 1.4;
+    color: #888888;
+    /* cinza */
+    opacity: 0.06;
+    /* bem transparente */
+    pointer-events: none;
+    /* não atrapalha clique nos elementos */
+    z-index: 0;
+}
+
+
+/* Container geral centralizado na tela */
+.container-geral {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* centraliza na vertical */
+    align-items: center;
+    /* centraliza na horizontal */
+    padding: 20px;
+    position: relative;
+    z-index: 1;
+    /* fica na frente dos códigos de fundo */
+}
+
+
+
+/* Cartão branco no meio da tela */
+.cartao-principal {
+    /* fundo transparente com “branco” bem fraquinho */
+    background: #ffffff1a;
+
+    /* cor do texto */
+    color: #ffffff;
+
+    /* bordas arredondadas */
+    border-radius: 12px;
+
+    /* borda bem suave, pra parecer vidro */
+    border: 1px solid rgba(255, 255, 255, 0.35);
+
+    padding: 20px;
+    max-width: 900px;
+    width: 100%;
+    display: flex;
+    gap: 20px;
+
+    /* sombra suave em volta do cartão */
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+
+    /* 💡 ESSA LINHA FAZ O EFEITO DE VIDRO (BORRA O FUNDO) */
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px); /* para alguns navegadores */
+
+    /* NÃO usamos opacity aqui, pra não deixar o texto transparente junto */
+}
+
+
+/* Coluna esquerda: foto + balões */
+.coluna-esquerda {
+    width: 30%;
+    min-width: 220px;
+    text-align: center;
+}
+
+/* "Foto" */
+.foto-perfil {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-image: url("../img/fotoperfil.jpg");
+    background-size: cover;      /* faz a imagem preencher o círculo */
+    background-position: center; /* centraliza o rosto no meio */
+    background-repeat: no-repeat;/* não repetir a imagem */
+    margin: 0 auto 12px auto;
+}
+
+
+/* Nome e subtítulo embaixo da foto */
+.nome-perfil {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.subtitulo-perfil {
+    font-size: 13px;
+    color: #838383;
+    margin-bottom: 16px;
+}
+
+/* Container dos balõezinhos */
+.baloes-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Cada balão (botão) */
+.botao-balao {
+    border: 2px solid #14532D;
+    background-color: #ffffff;
+    color: #14532D;
+    border-radius: 999px;
+
+    padding: 10px 16px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Balão ativo (selecionado) */
+.botao-balao.ativo {
+    background-color: #14532D;
+    color: #ffffff;
+}
+
+/* Coluna direita: conteúdo que muda */
+.coluna-direita {
+    width: 70%;
+    /* tira o max-height pra ela poder acompanhar o cartão */
+    /* max-height: 400px;  <-- pode comentar ou apagar */
+    overflow-y: auto;
+
+    display: flex;
+    flex-direction: column;
+
+    /* ela agora ocupa o espaço todo disponível */
+    flex: 1;
+
+    /* centraliza o conteúdo (a seção ativa) no meio da altura */
+    justify-content: center;
+
+    /* o conteúdo usa a largura inteira da coluna */
+    align-items: center;
+    text-align: center;
+
+    padding-top: 30px; /* se quiser, pode diminuir depois */
+}
+
+/* garante que a seção ative ocupe a largura toda */
+.coluna-direita .secao {
+    width: 100%;
+}
+
+
+
+
+
+/* Cada seção (Início, Sobre, Redes, Currículo, Contato) */
+.secao {
+    display: none;
+    /* começam escondidas */
+}
+
+/* Seção visível */
+.secao.ativa {
+    display: block;
+}
+
+/* Títulos e texto */
+.secao h2 {
+    margin-bottom: 8px;
+    font-size: 20px;
+    text-align: center;  /* centraliza o texto do título */
+}
+
+.secao p {
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+/* Listas simples com bolinhas */
+.lista-simples,
+.lista-simples li {
+    list-style: none;
+}
+
+
+.lista-simples {
+    list-style: none;      /* sem bolinhas, se você quiser sem */
+    margin: 8px 0;
+    padding: 0;
+
+    display: inline-block; /* faz a lista virar um bloquinho centralizável */
+    text-align: left;      /* dentro da lista, texto alinhado à esquerda */
+}
+
+.lista-simples li {
+    margin-bottom: 4px;    /* espacinho entre as linhas */
+}
+
+.lista-formacao li {
+    margin-bottom: 20px;
+}
+
+
+
+/* Links dentro do conteúdo (redes, contatos, etc.) */
+.secao a {
+    color: #3949ab;
+    text-decoration: none;
+}
+
+.secao a:hover {
+    text-decoration: underline;
+}
+
+/* Rodapé */
+footer {
+    margin-top: 10px;
+    font-size: 12px;
+    color: #cccccc;
+}
+
+/* Responsivo: quando a tela for pequena (celular) */
+@media (max-width: 700px) {
+    .cartao-principal {
+        flex-direction: column;
+    }
+
+    .coluna-esquerda,
+    .coluna-direita {
+        width: 100%;
+    }
+
+    .coluna-direita {
+        max-height: none;
+    }
+}
